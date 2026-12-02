@@ -1,47 +1,38 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Mohammed Lahoua</h1>
-<h3 align="center">AI & Data Science Master’s Student</h3>
+<h3 align="center">AI & Data Science Master’s Student | Computer Vision & Data Engineering</h3>
 
-<!-- <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
--->
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+
 ## 📌 About Me
-- 🎓 Master's student in Intelligent Processing Systems Specialty AI & Data Science (Faculty of Science, Rabat), building on a Bachelor's in Big Data & Artificial Intelligence and a DUT in Computer Systems & Networks.
-- 🧠 Focused on applied machine learning, data engineering pipelines—from real-time vision and predictive modeling to relational schemas and ETL workflows.
-- 🛠️ Working primarily with Python, SQL, Talend, Docker, Keycloak, PostgreSQL, Microsoft SQL Server, Power BI, Tableau, OLLAMA, Packet Tracer , and Linux.
-- 🔎 Actively seeking a PFE / internship in AI, Data Science, or Data Engineering.
-
+- 🎓 Master's student in **Intelligent Processing Systems** (Faculty of Science, Rabat), building on a Bachelor's in **Big Data & Artificial Intelligence** and a DUT in **Computer Systems & Networks**.
+- 🧠 Focused on **Computer Vision**, **Applied Machine Learning**, and **Data Engineering**—from real-time vision and predictive modeling to normalized schemas, ETL pipelines, and Flask web apps.
+- 🛠️ Working primarily with **Python**, **SQL**, **OpenCV**, **MediaPipe**, **Scikit-learn**, **XGBoost**, **Pandas**, **Talend Open Studio**, **PostgreSQL**, **SQLite**, **MongoDB**, **Flask**, **Docker**, and **Linux**.
+- 🔎 Actively seeking a **PFE / internship** in **AI, Data Science, or Data Engineering**.
 
 ## 🛠️ Languages & Tools
 
-<h3 align="center">Programming Languages</h3>
+<h3 align="center">Programming & ML / Data</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="40" />
 </p>
 
-<h3 align="center">Database</h3>
+<h3 align="center">Databases</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
-
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
 </p>
 
-<h3 align="center">DevOps & Cloud</h3>
+<h3 align="center">DevOps & Infrastructure</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
-
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
 </p>
 
 ## 🔗 Connect with Me
@@ -51,5 +42,4 @@
 </p>
 
 ## 💬 Quote
->﴿ إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ ﴾ سورة الزمر (الآية 10) 
-
+> إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ ﴾ سورة الزمر (الآية 10) ﴿
