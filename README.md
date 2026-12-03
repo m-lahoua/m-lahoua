@@ -15,8 +15,8 @@
 <h3 align="center">Programming & ML / Data</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" height="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" height="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" height="40" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/FFFFFF" alt="Pandas" height="40" />
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="Scikit-learn" height="40" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" height="40" />
 </p>
 
