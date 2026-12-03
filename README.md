@@ -27,14 +27,14 @@
   <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" height="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" height="28" />
+  <img src="https://raw.githubusercontent.com/minio/minio/master/docs/logo.svg" alt="MinIO" height="40" />
 </p>
 
 <h3 align="center">BI & ETL Tools</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Talend-FF6D70?style=for-the-badge&logo=talend&logoColor=white" alt="Talend" height="28" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" height="28" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" height="28" />
+  <img src="https://cdn.simpleicons.org/talend/FF6D70" alt="Talend" height="40" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" height="40" />
+  <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="Tableau" height="40" />
 </p>
 
 <h3 align="center">Auth, DevOps & Infrastructure</h3>
@@ -43,7 +43,7 @@
   <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="Linux" height="40" />
   <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
-  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak" height="28" />&nbsp;&nbsp;
+  <img src="https://www.keycloak.org/resources/images/icon.svg" alt="Keycloak" height="40" />
 </p>
 
 <h3 align="center">Dev & Workflow Tools</h3>
